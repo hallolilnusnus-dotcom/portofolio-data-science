@@ -29,12 +29,14 @@ Setiap proyek akan memiliki foldernya sendiri beserta README yang menjelaskan tu
 ```
 portofolio-data-science/
 ├── README.md
-├── time-series/
-├── data-mining/
-└── ...
+├── time-series/                       Analisis deret waktu
+├── data-mining/                       KNN, Naive Bayes, Random Forest
+├── spm-seven-tools/                   Pengendalian mutu statistik
+├── statistika-kesehatan-lingkungan/   Distribusi probabilitas
+└── rancangan-percobaan/               Split Plot
 ```
 
-Folder-folder di atas akan ditambahkan seiring proyek diunggah.
+Folder-folder ini masih kosong dan akan terisi seiring proyek diunggah.
 
 ## Cara membaca proyek di sini
 
